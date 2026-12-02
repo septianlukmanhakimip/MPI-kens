@@ -1,0 +1,6 @@
+{
+  "name": "Jelajah Bangun Datar",
+  "description": "Media Pembelajaran Interaktif Matematika Kelas 5 SD tentang ciri-ciri dan perbandingan berbagai jenis segitiga serta segi empat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
